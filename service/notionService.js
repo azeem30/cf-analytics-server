@@ -98,7 +98,7 @@ function computeDailyStatistics(records) {
         ? (new Date(sortedDates[sortedDates.length - 1]) - new Date(sortedDates[0])) / (1000 * 60 * 60 * 24) - 29
         : 0;
     
-    return { averageProblemsDaily, practiceDuration: Math.round(timeDifference) };
+    return { averageProblemsDaily: averageProblemsDaily.toFixed(2), practiceDuration: Math.round(timeDifference) };
 }
 
 function computeProblemStatistics(records) {
